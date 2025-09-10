@@ -1,0 +1,225 @@
+[{
+        "id": 2,
+        "logo": "logo.png",
+        "name": "Saudi style",
+        "description": "Lorem ipsum dolor sit lorenm i amet, consectetur adipisicing elit. Eum, ea, ducimus!",
+        "stars": [
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bx-star"
+        ],
+        "price": "€09.00",
+        "priceText": "",
+        "images": [{
+                "src": "matts/kabe-white.png",
+                "alt": "white"
+            },
+            {
+                "src": "matts/star-red.png",
+                "alt": "red"
+            },
+            {
+                "src": "matts/flower-pink.png",
+                "alt": "pink"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "logo": "logo.png",
+        "name": "Turkish style",
+        "description": "Lorem ipsum dolor sit lorenm i amet, consectetur adipisicing elit. Eum, ea, ducimus!",
+        "stars": [
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bx-star"
+        ],
+        "price": "€09.00",
+        "priceText": "",
+        "images": [{
+                "src": "matts/flower-pink.png",
+                "alt": "pink"
+            },
+            {
+                "src": "matts/star-red.png",
+                "alt": "red"
+            },
+            {
+                "src": "matts/kabe-white.png",
+                "alt": "white"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "logo": "logo.png",
+        "name": "Turkish style",
+        "description": "Lorem ipsum dolor sit lorenm i amet, consectetur adipisicing elit. Eum, ea, ducimus!",
+        "stars": [
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bx-star"
+        ],
+        "price": "€09.00",
+        "priceText": "",
+        "images": [{
+                "src": "matts/star-red.png",
+                "alt": "red"
+            },
+            {
+                "src": "matts/flower-pink.png",
+                "alt": "pink"
+            },
+            {
+                "src": "matts/kabe-white.png",
+                "alt": "white"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "logo": "logo.png",
+        "name": "Saudi style",
+        "description": "Lorem ipsum dolor sit lorenm i amet, consectetur adipisicing elit. Eum, ea, ducimus!",
+        "stars": [
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bx-star"
+        ],
+        "price": "€09.00",
+        "priceText": "",
+        "images": [{
+                "src": "matts/kabe-white.png",
+                "alt": "white"
+            },
+            {
+                "src": "matts/star-red.png",
+                "alt": "red"
+            },
+            {
+                "src": "matts/flower-pink.png",
+                "alt": "pink"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "logo": "logo.png",
+        "name": "Turkish style",
+        "description": "Lorem ipsum dolor sit lorenm i amet, consectetur adipisicing elit. Eum, ea, ducimus!",
+        "stars": [
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bx-star"
+        ],
+        "price": "€09.00",
+        "priceText": "",
+        "images": [{
+                "src": "matts/flower-pink.png",
+                "alt": "pink"
+            },
+            {
+                "src": "matts/star-red.png",
+                "alt": "red"
+            },
+            {
+                "src": "matts/kabe-white.png",
+                "alt": "white"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "logo": "logo.png",
+        "name": "Turkish style",
+        "description": "Lorem ipsum dolor sit lorenm i amet, consectetur adipisicing elit. Eum, ea, ducimus!",
+        "stars": [
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bx-star"
+        ],
+        "price": "€09.00",
+        "priceText": "",
+        "images": [{
+                "src": "matts/star-red.png",
+                "alt": "red"
+            },
+            {
+                "src": "matts/flower-pink.png",
+                "alt": "pink"
+            },
+            {
+                "src": "matts/kabe-white.png",
+                "alt": "white"
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "logo": "logo.png",
+        "name": "Saudi style",
+        "description": "Lorem ipsum dolor sit lorenm i amet, consectetur adipisicing elit. Eum, ea, ducimus!",
+        "stars": [
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bx-star"
+        ],
+        "price": "€09.00",
+        "priceText": "",
+        "images": [{
+                "src": "matts/kabe-white.png",
+                "alt": "white"
+            },
+            {
+                "src": "matts/star-red.png",
+                "alt": "red"
+            },
+            {
+                "src": "matts/flower-pink.png",
+                "alt": "pink"
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "logo": "logo.png",
+        "name": "Turkish style",
+        "description": "Lorem ipsum dolor sit lorenm i amet, consectetur adipisicing elit. Eum, ea, ducimus!",
+        "stars": [
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bxs-star",
+            "bx bx-star"
+        ],
+        "price": "€09.00",
+        "priceText": "",
+        "images": [{
+                "src": "matts/flower-pink.png",
+                "alt": "pink"
+            },
+            {
+                "src": "matts/star-red.png",
+                "alt": "red"
+            },
+            {
+                "src": "matts/kabe-white.png",
+                "alt": "white"
+            }
+        ]
+    }
+]

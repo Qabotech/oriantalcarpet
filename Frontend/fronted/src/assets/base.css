@@ -1,0 +1,34 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Orienta", serif;
+        font-weight: 400;
+        font-style: normal;
+        text-decoration: none;
+    }
+    
+     :root {
+        --primary-color: #1e3d2f;
+        /* Dark Green */
+        --accent-color: #c59b5f;
+        /* Gold */
+        --background-color: #f5efe4;
+        /* Beige */
+        --card-background: #e0d0b8;
+        /* Dark Beige */
+        --text-color: #15261b;
+        /* Deep Green */
+        --secondary-accent: #b38e5d;
+        /* Muted Gold */
+    }
+    
+    body {
+        background-color: var(--background-color);
+        overflow-x: hidden;
+    }
+    
+     ::-webkit-scrollbar {
+        width: 5px;
+        display: none;
+    }
